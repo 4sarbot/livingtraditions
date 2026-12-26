@@ -5,7 +5,6 @@ a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
 a:hover,button:hover{color:var(--red)}
 button{font:inherit;border:0;background:none;color:inherit;padding:0;cursor:pointer}
 :focus-visible{outline:3px solid #ac4b28;outline-offset:5px}
-.skip{position:fixed;z-index:5;left:-120vw;background:white;padding:.8rem}.skip:focus{left:5%}
 .wrap{width:min(90%,1390px);margin:auto}
 header{background:var(--paper)}
 .bar,.bar nav,.brand,footer,.menuhead,.where,.pager{display:flex;align-items:center}
